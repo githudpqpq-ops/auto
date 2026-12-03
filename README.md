@@ -1,8 +1,3 @@
-# Практическая работа 3.1.61
-## Проверка работоспособности процесса CI/CD
-
-Учебный веб-проект используется для проверки автоматической сборки, тестирования и публикации сайта с помощью GitHub Actions.
-
 ### Этапы pipeline
 1. **Build** — установка зависимостей и production-сборка Vite в папку `dist/`.
 2. **Test** — запуск автоматических проверок командой `npm test`.
@@ -39,9 +34,6 @@ npm install
 npm test
 npm run build
 ```
-
-### Адрес проекта
-https://githudpqpq-ops.github.io/auto/
 
 ### Настройка GitHub Pages
 Для публикации откройте **Settings → Pages → Build and deployment** и установите **Source: GitHub Actions**. GitHub Actions не может включить Pages автоматически при текущих правах подключения. Включите источник `GitHub Actions` вручную в настройках репозитория.
