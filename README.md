@@ -44,4 +44,4 @@ npm run build
 https://githudpqpq-ops.github.io/auto/
 
 ### Настройка GitHub Pages
-Для публикации откройте **Settings → Pages → Build and deployment** и установите **Source: GitHub Actions**. Workflow также пытается включить Pages автоматически через `enablement: true`, если у GitHub Actions есть необходимые права.
+Для публикации откройте **Settings → Pages → Build and deployment** и установите **Source: GitHub Actions**. GitHub Actions не может включить Pages автоматически при текущих правах подключения. Включите источник `GitHub Actions` вручную в настройках репозитория.
