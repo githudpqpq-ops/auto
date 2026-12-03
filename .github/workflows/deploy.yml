@@ -60,7 +60,7 @@ jobs:
         run: npm test
 
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: needs.build.result == 'success' && needs.test.result == 'success'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
